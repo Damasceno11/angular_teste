@@ -1,0 +1,4 @@
+{
+  "HELLO": "Olá, mundo!",
+  "WELCOME": "Seja bem viundo(a), {{nome}}"
+}
